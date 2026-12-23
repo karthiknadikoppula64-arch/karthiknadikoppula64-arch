@@ -1,16 +1,55 @@
-### Hi, I'm Karthik 👋
+<div align="center">
 
-I'm a student who likes building tools at the edge of machine learning and data privacy.
+# Hi, I'm Karthik 👋
 
-**What I'm working on**
-- **FraudLens / ChronoSentry**: a time-aware, cost-sensitive credit card fraud detection dashboard with SHAP explanations, drift monitoring and a review-queue simulator
-- Learning how the data economy works: data brokers, cookies, fingerprinting, real-time bidding and India's DPDP Act
+### B.Tech Final Year • Usha Rama College of Engineering and Technology
 
-**Tech I use**
-TypeScript • React • Vite • Tailwind CSS • Python • Node.js • Recharts
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Learning+Python+%26+Machine+Learning;Building+small+projects;Next%3A+F1+Winner+Predictor" alt="Typing SVG" />
 
-**Featured project**
-[fraudlens-ai-fraud-intelligence](https://github.com/karthiknadikoppula64-arch/fraudlens-ai-fraud-intelligence): academic research prototype for fraud detection with interactive ML analytics, risk scoring, explainability and drift monitoring
+<br>
 
-**Reach me**
-karthiknadikoppula00@gmail.com
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,vite,tailwind,nodejs,git,github,vscode" alt="Skills" />
+
+<br><br>
+
+![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Projects
+
+| Project | What it is |
+|---|---|
+| **TripFlex** | Travel booking mini-project website |
+| **F1 Winner Predictor** | Upcoming ML project using Pandas and scikit-learn |
+
+## 🌱 Currently Learning
+
+- Python functions and problem solving
+- SQL basics
+- Pandas and scikit-learn
+- How data brokers, cookies, fingerprinting, and India's DPDP Act work
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=karthiknadikoppula64-arch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthiknadikoppula64-arch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+## 📫 Reach Me
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-karthiknadikoppula64%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthiknadikoppula64@gmail.com)
+
+</div>
